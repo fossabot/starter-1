@@ -1,4 +1,6 @@
 # Mintlify Starter Kit
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fstarter.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fstarter?ref=badge_shield)
+
 
 Use the starter kit to get your docs deployed and ready to customize.
 
@@ -41,3 +43,7 @@ Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/sett
 
 ### Resources
 - [Mintlify documentation](https://mintlify.com/docs)
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fstarter.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fstarter?ref=badge_large)
